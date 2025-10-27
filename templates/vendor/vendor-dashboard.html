@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<!-- Required meta tags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<!-- Favicon Icon Css -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../image/favicon-32x32.png">
+<!-- Animation CSS -->
+<link rel="stylesheet" href="../../css/animate.css" type="text/css">  
+<!-- Font Css -->
+<link href="../../google-fonts/css2a55.css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<link href="../../font-awesome/4.7.0/css/font-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="../../css/ionicons.min.css" type="text/css" rel="stylesheet">
+<!-- Owl Css -->
+<link href="../../css/owl.carousel.min.css" type="text/css" rel="stylesheet">
+<link href="../../css/owl.theme.default.min.css" type="text/css" rel="stylesheet">
+<!-- Magnific Popup Css -->
+<link href="../../css/magnific-popup.css" type="text/css" rel="stylesheet">
+<!-- Bootstrap Css --> 
+<link href="../../css/bootstrap.min.css" type="text/css" rel="stylesheet">
+<!-- Price Filter Css --> 
+<link href="../../css/jquery-ui.css" type="text/css" rel="stylesheet">
+<!-- Scrollbar Css -->
+<link href="../../css/mCustomScrollbar.min.css" type="text/css" rel="stylesheet">
+<!-- Select2 Css --> 
+<link href="../../css/select2.min.css" type="text/css" rel="stylesheet">
+<!-- main css --> 
+<link href="../../css/style.css" type="text/css" rel="stylesheet">
+<link href="../../css/responsive.css" type="text/css" rel="stylesheet">
+<!-- Black & White Theme CSS -->
+<link href="../../css/theme-bw.css" type="text/css" rel="stylesheet">
+<!-- Vendor Dashboard CSS -->
+<link href="../../css/vendor-dashboard.css" type="text/css" rel="stylesheet">
+<!-- Vendor Dashboard JavaScript -->
+<script src="../../js/vendor-dashboard.js"></script>
+<title>ATZ Shop - Vendor Dashboard</title>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={id}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+ gtag('config', 'UA-106310707-1', { 'anonymize_ip': true });
+</script>
+
+<!-- Start of StatCounter Code -->
+<script>
+	<!--
+	var sc_project=11921154;
+	var sc_security="6c07f98b";
+		var scJsHost = (("https:" == document.location.protocol) ?
+		"https://secure." : "http://www.");
+			//-->
+			
+document.write("<sc"+"ript src='" +scJsHost +"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<!-- End of StatCounter Code -->
+
+</head>
+<body class="theme-bw vendor-dashboard">
+<!-- LOADER -->
+<div id="preloader">
+    <div class="loading_wrap">
+        <img src="../../image/loader_logo.png" alt="logo">
+    </div>
+</div>
+<!-- LOADER -->
+
+<!-- Start Header Section -->
+<header class="header-4">
+	<div class="header-top">
+    	<div class="container">
+        	<div class="row">
+            	<div class="col-md-6">
+                    <ul class="header_list text-md-left text-center">
+                        <li><a href="tel:+ 00 123 456 789"><i class="fa fa-phone"></i>+ 00 123 456 789</a></li>
+                        <li><a href="mailto:info@gmail.com"><i class="fa fa-envelope-o"></i>info@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <ul class="header_list text-md-right text-center">
+                        <li><a href="#test-popup1" class="open-popup-link">Login</a></li>
+                        <li><a href="../../templates/home/index.html"><i class="fa fa-home"></i>Back to Store</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+	<div class="header-btm">
+    	<div class="container">
+        	<div class="row">
+            	<div class="col-md-3">
+                	<div class="header-logo">
+                    	<a href="../../templates/home/index.html"><img src="../../image/logo.png" alt="logo"></a>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                	<div class="header-right">
+                    	<div class="header-cart">
+                        	<a href="#" class="cart-icon">
+                            	<img src="../../image/cart-icon.png" alt="cart">
+                            	<span>3</span>
+                            </a>
+                        </div>
+                        <div class="header-form">
+                        	<form class="search-form">
+                            	<input type="text" placeholder="Search products...">
+                            	<button type="submit"><i class="fa fa-search"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- End Header Section -->
+
+<!-- Start Vendor Dashboard Section -->
+<section class="vendor-dashboard-section">
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-md-4">
+                <div class="vendor-sidebar">
+                    <div class="vendor-profile">
+                        <div class="profile-avatar">
+                            <img src="../../image/vendor-avatar.jpg" alt="Vendor Avatar">
+                        </div>
+                        <div class="profile-info">
+                            <h4>John Smith</h4>
+                            <p>Premium Vendor</p>
+                            <div class="vendor-rating">
+                                <span class="rating-stars">★★★★★</span>
+                                <span class="rating-number">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <nav class="vendor-nav">
+                        <ul class="nav-menu">
+                            <li class="nav-item active">
+                                <a href="#dashboard" class="nav-link">
+                                    <i class="fa fa-dashboard"></i>
+                                    <span>Dashboard</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#sales-stats" class="nav-link">
+                                    <i class="fa fa-chart-line"></i>
+                                    <span>Sales Statistics</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#product-ratings" class="nav-link">
+                                    <i class="fa fa-star"></i>
+                                    <span>Product Ratings</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#reports" class="nav-link">
+                                    <i class="fa fa-flag"></i>
+                                    <span>Reports</span>
+                                    <span class="badge">5</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#notifications" class="nav-link">
+                                    <i class="fa fa-bell"></i>
+                                    <span>Notifications</span>
+                                    <span class="badge">12</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#add-product" class="nav-link">
+                                    <i class="fa fa-plus-circle"></i>
+                                    <span>Add Product</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#suppliers" class="nav-link">
+                                    <i class="fa fa-truck"></i>
+                                    <span>Suppliers</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#supplier-requests" class="nav-link">
+                                    <i class="fa fa-handshake-o"></i>
+                                    <span>Supplier Requests</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#chats" class="nav-link">
+                                    <i class="fa fa-comments"></i>
+                                    <span>Chats</span>
+                                    <span class="badge">3</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#inventory" class="nav-link">
+                                    <i class="fa fa-warehouse"></i>
+                                    <span>Inventory</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#customization" class="nav-link">
+                                    <i class="fa fa-cogs"></i>
+                                    <span>Customization</span>
+                                    <span class="badge">8</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="col-lg-9 col-md-8">
+                <div class="vendor-main-content">
+                    <!-- Dashboard Overview -->
+                    <div id="dashboard" class="dashboard-tab active">
+                        <div class="dashboard-header">
+                            <h2>Vendor Dashboard</h2>
+                            <p>Welcome back! Here's your business overview.</p>
+                        </div>
+                        
+                        <!-- Stats Cards -->
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fa fa-dollar"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 id="total-sales">$0</h3>
+                                    <p>Total Sales</p>
+                                    <span class="stat-change positive" id="sales-change">+0%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 id="total-orders">0</h3>
+                                    <p>Orders</p>
+                                    <span class="stat-change positive" id="orders-change">+0%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 id="avg-rating">0.0</h3>
+                                    <p>Rating</p>
+                                    <span class="stat-change positive" id="rating-change">+0.0</span>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fa fa-eye"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 id="product-views">0</h3>
+                                    <p>Product Views</p>
+                                    <span class="stat-change positive" id="views-change">+0%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Recent Activity -->
+                        <div class="dashboard-widgets">
+                            <div class="widget">
+                                <div class="widget-header">
+                                    <h4>Recent Orders</h4>
+                                    <a href="#" class="view-all">View All</a>
+                                </div>
+                                <div class="widget-content">
+                                    <div class="order-item">
+                                        <div class="order-info">
+                                            <h5>Order #12345</h5>
+                                            <p>Customer: John Doe</p>
+                                        </div>
+                                        <div class="order-status">
+                                            <span class="status pending">Pending</span>
+                                            <span class="order-amount">$89.99</span>
+                                        </div>
+                                    </div>
+                                    <div class="order-item">
+                                        <div class="order-info">
+                                            <h5>Order #12344</h5>
+                                            <p>Customer: Jane Smith</p>
+                                        </div>
+                                        <div class="order-status">
+                                            <span class="status shipped">Shipped</span>
+                                            <span class="order-amount">$156.50</span>
+                                        </div>
+                                    </div>
+                                    <div class="order-item">
+                                        <div class="order-info">
+                                            <h5>Order #12343</h5>
+                                            <p>Customer: Mike Johnson</p>
+                                        </div>
+                                        <div class="order-status">
+                                            <span class="status delivered">Delivered</span>
+                                            <span class="order-amount">$234.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="widget">
+                                <div class="widget-header">
+                                    <h4>Top Products</h4>
+                                    <a href="#" class="view-all">View All</a>
+                                </div>
+                                <div class="widget-content">
+                                    <div class="product-item">
+                                        <img src="../../image/product-1.jpg" alt="Product">
+                                        <div class="product-info">
+                                            <h5>Wireless Headphones</h5>
+                                            <p>Sales: 45 units</p>
+                                        </div>
+                                        <div class="product-rating">
+                                            <span class="stars">★★★★★</span>
+                                            <span class="rating">4.9</span>
+                                        </div>
+                                    </div>
+                                    <div class="product-item">
+                                        <img src="../../image/product-2.jpg" alt="Product">
+                                        <div class="product-info">
+                                            <h5>Smart Watch</h5>
+                                            <p>Sales: 32 units</p>
+                                        </div>
+                                        <div class="product-rating">
+                                            <span class="stars">★★★★☆</span>
+                                            <span class="rating">4.7</span>
+                                        </div>
+                                    </div>
+                                    <div class="product-item">
+                                        <img src="../../image/product-3.jpg" alt="Product">
+                                        <div class="product-info">
+                                            <h5>Bluetooth Speaker</h5>
+                                            <p>Sales: 28 units</p>
+                                        </div>
+                                        <div class="product-rating">
+                                            <span class="stars">★★★★★</span>
+                                            <span class="rating">4.8</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sales Statistics -->
+                    <div id="sales-stats" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Sales Statistics</h2>
+                            <p>Detailed analysis of your sales performance.</p>
+                        </div>
+                        
+                        <div class="stats-filters">
+                            <select class="form-control">
+                                <option>Last 7 days</option>
+                                <option>Last 30 days</option>
+                                <option>Last 3 months</option>
+                                <option>Last year</option>
+                            </select>
+                        </div>
+                        
+                        <div class="chart-container">
+                            <canvas id="salesChart"></canvas>
+                        </div>
+                        
+                        <div class="stats-summary">
+                            <div class="summary-card">
+                                <h4>Revenue</h4>
+                                <h3>$12,450</h3>
+                                <p>Total revenue this period</p>
+                            </div>
+                            <div class="summary-card">
+                                <h4>Orders</h4>
+                                <h3>156</h3>
+                                <p>Total orders processed</p>
+                            </div>
+                            <div class="summary-card">
+                                <h4>Average Order</h4>
+                                <h3>$79.81</h3>
+                                <p>Average order value</p>
+                            </div>
+                            <div class="summary-card">
+                                <h4>Growth</h4>
+                                <h3>+12.5%</h3>
+                                <p>Compared to last period</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Ratings -->
+                    <div id="product-ratings" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Product Ratings</h2>
+                            <p>Customer feedback and ratings for your products.</p>
+                        </div>
+                        
+                        <div class="ratings-overview">
+                            <div class="overall-rating">
+                                <div class="rating-circle">
+                                    <h2>4.8</h2>
+                                    <div class="rating-stars">★★★★★</div>
+                                    <p>Overall Rating</p>
+                                </div>
+                            </div>
+                            
+                            <div class="rating-breakdown">
+                                <div class="rating-bar">
+                                    <span>5★</span>
+                                    <div class="bar">
+                                        <div class="fill" style="width: 85%"></div>
+                                    </div>
+                                    <span>85%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>4★</span>
+                                    <div class="bar">
+                                        <div class="fill" style="width: 12%"></div>
+                                    </div>
+                                    <span>12%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>3★</span>
+                                    <div class="bar">
+                                        <div class="fill" style="width: 2%"></div>
+                                    </div>
+                                    <span>2%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>2★</span>
+                                    <div class="bar">
+                                        <div class="fill" style="width: 1%"></div>
+                                    </div>
+                                    <span>1%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>1★</span>
+                                    <div class="bar">
+                                        <div class="fill" style="width: 0%"></div>
+                                    </div>
+                                    <span>0%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="recent-reviews">
+                            <h4>Recent Reviews</h4>
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <img src="../../image/customer-1.jpg" alt="Customer">
+                                    <div class="review-info">
+                                        <h5>Sarah Johnson</h5>
+                                        <div class="review-rating">★★★★★</div>
+                                    </div>
+                                    <span class="review-date">2 days ago</span>
+                                </div>
+                                <p>"Excellent product! Fast shipping and great quality. Highly recommended!"</p>
+                            </div>
+                            
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <img src="../../image/customer-2.jpg" alt="Customer">
+                                    <div class="review-info">
+                                        <h5>Mike Chen</h5>
+                                        <div class="review-rating">★★★★☆</div>
+                                    </div>
+                                    <span class="review-date">5 days ago</span>
+                                </div>
+                                <p>"Good product overall, but could be improved in some areas. Still satisfied with purchase."</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reports -->
+                    <div id="reports" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Reports</h2>
+                            <p>Manage and respond to customer reports.</p>
+                        </div>
+                        
+                        <div class="reports-list">
+                            <div class="report-item">
+                                <div class="report-header">
+                                    <h5>Product Quality Issue</h5>
+                                    <span class="report-status urgent">Urgent</span>
+                                </div>
+                                <p>Customer reported defective product received</p>
+                                <div class="report-meta">
+                                    <span>Reported by: John Doe</span>
+                                    <span>Product: Wireless Headphones</span>
+                                    <span>Date: 2 hours ago</span>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="btn btn-primary">Respond</button>
+                                    <button class="btn btn-secondary">View Details</button>
+                                </div>
+                            </div>
+                            
+                            <div class="report-item">
+                                <div class="report-header">
+                                    <h5>Shipping Delay</h5>
+                                    <span class="report-status medium">Medium</span>
+                                </div>
+                                <p>Customer complaint about delayed shipping</p>
+                                <div class="report-meta">
+                                    <span>Reported by: Jane Smith</span>
+                                    <span>Order: #12345</span>
+                                    <span>Date: 1 day ago</span>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="btn btn-primary">Respond</button>
+                                    <button class="btn btn-secondary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Notifications -->
+                    <div id="notifications" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Notifications</h2>
+                            <p>Stay updated with important notifications.</p>
+                        </div>
+                        
+                        <div class="notifications-list">
+                            <div class="notification-item unread">
+                                <div class="notification-icon">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <h5>New Order Received</h5>
+                                    <p>Order #12346 has been placed for $89.99</p>
+                                    <span class="notification-time">5 minutes ago</span>
+                                </div>
+                            </div>
+                            
+                            <div class="notification-item unread">
+                                <div class="notification-icon">
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <h5>New Review</h5>
+                                    <p>Customer left a 5-star review for Wireless Headphones</p>
+                                    <span class="notification-time">1 hour ago</span>
+                                </div>
+                            </div>
+                            
+                            <div class="notification-item">
+                                <div class="notification-icon">
+                                    <i class="fa fa-truck"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <h5>Order Shipped</h5>
+                                    <p>Order #12344 has been shipped successfully</p>
+                                    <span class="notification-time">3 hours ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Add Product -->
+                    <div id="add-product" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Add New Product</h2>
+                            <p>Add a new product to your store.</p>
+                        </div>
+                        
+                        <form class="product-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Product Name</label>
+                                    <input type="text" class="form-control" placeholder="Enter product name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Category</label>
+                                    <select class="form-control">
+                                        <option>Electronics</option>
+                                        <option>Clothing</option>
+                                        <option>Home & Garden</option>
+                                        <option>Sports</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Price</label>
+                                    <input type="number" class="form-control" placeholder="0.00">
+                                </div>
+                                <div class="form-group">
+                                    <label>Stock Quantity</label>
+                                    <input type="number" class="form-control" placeholder="0">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Description</label>
+                                <textarea class="form-control" rows="4" placeholder="Enter product description"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Product Images</label>
+                                <div class="image-upload">
+                                    <input type="file" multiple accept="image/*">
+                                    <div class="upload-area">
+                                        <i class="fa fa-cloud-upload"></i>
+                                        <p>Drag & drop images here or click to browse</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Add Product</button>
+                                <button type="button" class="btn btn-secondary">Save as Draft</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Suppliers -->
+                    <div id="suppliers" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Suppliers</h2>
+                            <p>Manage your supplier relationships.</p>
+                        </div>
+                        
+                        <div class="suppliers-grid">
+                            <div class="supplier-card">
+                                <div class="supplier-info">
+                                    <img src="../../image/supplier-1.jpg" alt="Supplier">
+                                    <div class="supplier-details">
+                                        <h5>TechCorp Solutions</h5>
+                                        <p>Electronics Supplier</p>
+                                        <div class="supplier-rating">★★★★★ 4.9</div>
+                                    </div>
+                                </div>
+                                <div class="supplier-actions">
+                                    <button class="btn btn-primary">Contact</button>
+                                    <button class="btn btn-secondary">View Products</button>
+                                </div>
+                            </div>
+                            
+                            <div class="supplier-card">
+                                <div class="supplier-info">
+                                    <img src="../../image/supplier-2.jpg" alt="Supplier">
+                                    <div class="supplier-details">
+                                        <h5>Fashion Forward</h5>
+                                        <p>Clothing Supplier</p>
+                                        <div class="supplier-rating">★★★★☆ 4.7</div>
+                                    </div>
+                                </div>
+                                <div class="supplier-actions">
+                                    <button class="btn btn-primary">Contact</button>
+                                    <button class="btn btn-secondary">View Products</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Supplier Requests -->
+                    <div id="supplier-requests" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Supplier Requests</h2>
+                            <p>Manage requests to suppliers.</p>
+                        </div>
+                        
+                        <div class="requests-list">
+                            <div class="request-item">
+                                <div class="request-header">
+                                    <h5>Bulk Order Request</h5>
+                                    <span class="request-status pending">Pending</span>
+                                </div>
+                                <p>Request for 100 units of Wireless Headphones</p>
+                                <div class="request-meta">
+                                    <span>Supplier: TechCorp Solutions</span>
+                                    <span>Date: 1 day ago</span>
+                                </div>
+                                <div class="request-actions">
+                                    <button class="btn btn-success">Approve</button>
+                                    <button class="btn btn-danger">Reject</button>
+                                    <button class="btn btn-secondary">Modify</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Chats -->
+                    <div id="chats" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Chats</h2>
+                            <p>Communicate with suppliers and customers.</p>
+                        </div>
+                        
+                        <div class="chat-container">
+                            <div class="chat-list">
+                                <div class="chat-item active">
+                                    <img src="../../image/supplier-1.jpg" alt="Supplier">
+                                    <div class="chat-info">
+                                        <h5>TechCorp Solutions</h5>
+                                        <p>Hey, we have new products available...</p>
+                                        <span class="chat-time">2 min ago</span>
+                                    </div>
+                                    <span class="unread-count">2</span>
+                                </div>
+                                
+                                <div class="chat-item">
+                                    <img src="../../image/customer-1.jpg" alt="Customer">
+                                    <div class="chat-info">
+                                        <h5>Sarah Johnson</h5>
+                                        <p>Thank you for the quick response!</p>
+                                        <span class="chat-time">1 hour ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="chat-messages">
+                                <div class="message received">
+                                    <img src="../../image/supplier-1.jpg" alt="Supplier">
+                                    <div class="message-content">
+                                        <p>Hey, we have new products available for bulk orders. Would you be interested?</p>
+                                        <span class="message-time">2 min ago</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="message sent">
+                                    <div class="message-content">
+                                        <p>Yes, I'm interested. Can you send me the catalog?</p>
+                                        <span class="message-time">1 min ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="chat-input">
+                                <input type="text" placeholder="Type your message...">
+                                <button class="btn btn-primary">Send</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Inventory -->
+                    <div id="inventory" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Inventory Management</h2>
+                            <p>Track and manage your product inventory.</p>
+                        </div>
+                        
+                        <div class="inventory-filters">
+                            <input type="text" class="form-control" placeholder="Search products...">
+                            <select class="form-control">
+                                <option>All Categories</option>
+                                <option>Electronics</option>
+                                <option>Clothing</option>
+                                <option>Home & Garden</option>
+                            </select>
+                        </div>
+                        
+                        <div class="inventory-table">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Product</th>
+                                        <th>SKU</th>
+                                        <th>Stock</th>
+                                        <th>Price</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <img src="../../image/product-1.jpg" alt="Product">
+                                            <span>Wireless Headphones</span>
+                                        </td>
+                                        <td>WH-001</td>
+                                        <td>45</td>
+                                        <td>$89.99</td>
+                                        <td><span class="status in-stock">In Stock</span></td>
+                                        <td>
+                                            <button class="btn btn-sm btn-primary">Edit</button>
+                                            <button class="btn btn-sm btn-secondary">View</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <img src="../../image/product-2.jpg" alt="Product">
+                                            <span>Smart Watch</span>
+                                        </td>
+                                        <td>SW-002</td>
+                                        <td>12</td>
+                                        <td>$199.99</td>
+                                        <td><span class="status low-stock">Low Stock</span></td>
+                                        <td>
+                                            <button class="btn btn-sm btn-primary">Edit</button>
+                                            <button class="btn btn-sm btn-secondary">View</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <img src="../../image/product-3.jpg" alt="Product">
+                                            <span>Bluetooth Speaker</span>
+                                        </td>
+                                        <td>BS-003</td>
+                                        <td>0</td>
+                                        <td>$59.99</td>
+                                        <td><span class="status out-of-stock">Out of Stock</span></td>
+                                        <td>
+                                            <button class="btn btn-sm btn-primary">Edit</button>
+                                            <button class="btn btn-sm btn-secondary">View</button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Customization -->
+                    <div id="customization" class="dashboard-tab">
+                        <div class="dashboard-header">
+                            <h2>Customization Requests</h2>
+                            <p>Manage product customization requests from customers.</p>
+                        </div>
+                        
+                        <div class="customization-list">
+                            <div class="customization-item">
+                                <div class="customization-header">
+                                    <h5>Custom Logo Design</h5>
+                                    <span class="customization-status pending">Pending</span>
+                                </div>
+                                <div class="customization-details">
+                                    <p><strong>Product:</strong> Wireless Headphones</p>
+                                    <p><strong>Customer:</strong> John Doe</p>
+                                    <p><strong>Request:</strong> Add company logo to the headphones</p>
+                                    <p><strong>Additional Notes:</strong> Logo should be in black and white, size 2cm x 2cm</p>
+                                </div>
+                                <div class="customization-images">
+                                    <img src="../../image/customization-1.jpg" alt="Customization">
+                                    <img src="../../image/customization-2.jpg" alt="Customization">
+                                </div>
+                                <div class="customization-actions">
+                                    <button class="btn btn-success">Approve</button>
+                                    <button class="btn btn-danger">Reject</button>
+                                    <button class="btn btn-primary">Request Quote</button>
+                                </div>
+                            </div>
+                            
+                            <div class="customization-item">
+                                <div class="customization-header">
+                                    <h5>Color Customization</h5>
+                                    <span class="customization-status approved">Approved</span>
+                                </div>
+                                <div class="customization-details">
+                                    <p><strong>Product:</strong> Smart Watch</p>
+                                    <p><strong>Customer:</strong> Jane Smith</p>
+                                    <p><strong>Request:</strong> Change band color to blue</p>
+                                    <p><strong>Additional Notes:</strong> Navy blue preferred</p>
+                                </div>
+                                <div class="customization-actions">
+                                    <button class="btn btn-primary">Update Status</button>
+                                    <button class="btn btn-secondary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End Vendor Dashboard Section -->
+
+<!-- Start Footer Section -->
+<footer>
+	<div class="footer-top">
+    	<div class="container">
+        	<div class="row">
+            	<div class="col-lg-3 col-md-6">
+                	<div class="footer-box">
+                    	<h5>About Us</h5>
+                    	<p>We are a leading e-commerce platform providing quality products and excellent customer service.</p>
+                    	<div class="social-icons">
+                        	<a href="#"><i class="fa fa-facebook"></i></a>
+                        	<a href="#"><i class="fa fa-twitter"></i></a>
+                        	<a href="#"><i class="fa fa-instagram"></i></a>
+                        	<a href="#"><i class="fa fa-linkedin"></i></a>
+                    	</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                	<div class="footer-box">
+                    	<h5>Quick Links</h5>
+                    	<ul>
+                        	<li><a href="../../templates/home/index.html">Home</a></li>
+                        	<li><a href="../../templates/shop/shop.html">Shop</a></li>
+                        	<li><a href="../../templates/blog/blog.html">Blog</a></li>
+                        	<li><a href="../../templates/utility/about-us.html">About Us</a></li>
+                    	</ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                	<div class="footer-box">
+                    	<h5>Customer Service</h5>
+                    	<ul>
+                        	<li><a href="../../templates/utility/contact.html">Contact Us</a></li>
+                        	<li><a href="../../templates/utility/faq.html">FAQ</a></li>
+                        	<li><a href="#">Shipping Info</a></li>
+                        	<li><a href="#">Returns</a></li>
+                    	</ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                	<div class="footer-box">
+                    	<h5>Newsletter</h5>
+                    	<p>Subscribe to our newsletter for updates and special offers.</p>
+                    	<form class="newsletter-form">
+                        	<input type="email" placeholder="Enter your email">
+                        	<button type="submit">Subscribe</button>
+                    	</form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-btm">
+    	<div class="container">
+        	<div class="row">
+            	<div class="col-md-6">
+                	<p>&copy; 2024 ATZ Shop. All rights reserved.</p>
+                </div>
+                <div class="col-md-6">
+                	<div class="payment-methods">
+                    	<img src="../../image/payment-methods.png" alt="Payment Methods">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- End Footer Section -->
+
+<!-- Scroll To Top -->
+<div class="scrollup">
+	<i class="fa fa-chevron-up"></i>
+</div>
+<!-- Scroll To Top -->
+
+<!-- jQuery -->
+<script src="../../js/jquery.min.js"></script>
+<!-- Bootstrap -->
+<script src="../../js/bootstrap.min.js"></script>
+<!-- Popper -->
+<script src="../../js/popper.min.js"></script>
+<!-- Owl Carousel -->
+<script src="../../js/owl.carousel.min.js"></script>
+<!-- Magnific Popup -->
+<script src="../../js/jquery.magnific-popup.min.js"></script>
+<!-- Custom Scrollbar -->
+<script src="../../js/mCustomScrollbar.concat.min.js"></script>
+<!-- Select2 -->
+<script src="../../js/select2.min.js"></script>
+<!-- Waypoint -->
+<script src="../../js/waypoint.js"></script>
+<!-- Count Up -->
+<script src="../../js/jquery.countup.js"></script>
+<!-- Images Loaded -->
+<script src="../../js/imagesloaded.pkgd.min.js"></script>
+<!-- Isotope -->
+<script src="../../js/isotope.min.js"></script>
+<!-- Price Slider -->
+<script src="../../js/jquery-price-slider.js"></script>
+<!-- Elevate Zoom -->
+<script src="../../js/jquery.elevatezoom.js"></script>
+<!-- Fit Videos -->
+<script src="../../js/jquery.fitvids.js"></script>
+<!-- Countdown -->
+<script src="../../js/countdown.min.js"></script>
+<!-- Custom -->
+<script src="../../js/custom.js"></script>
+<!-- Chart.js for sales statistics -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>

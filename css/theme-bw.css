@@ -1,0 +1,837 @@
+/* ===============================================
+   A2Z Clone - Sophisticated Black & White Theme
+   =============================================== */
+
+/* CSS Custom Properties for Theme System */
+:root {
+  /* Primary Colors - Sophisticated Black & White Palette */
+  --primary-black: #1a1a1a;
+  --primary-white: #ffffff;
+  --secondary-black: #2d2d2d;
+  --secondary-white: #f8f8f8;
+  
+  /* Accent Colors - Sophisticated Grays */
+  --accent-light-gray: #e8e8e8;
+  --accent-medium-gray: #6b6b6b;
+  --accent-dark-gray: #404040;
+  --accent-charcoal: #333333;
+  
+  /* Text Colors */
+  --text-primary: #1a1a1a;
+  --text-secondary: #6b6b6b;
+  --text-light: #ffffff;
+  --text-muted: #8a8a8a;
+  
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f8f8;
+  --bg-dark: #1a1a1a;
+  --bg-light: #fafafa;
+  
+  /* Border Colors */
+  --border-light: #e8e8e8;
+  --border-medium: #d0d0d0;
+  --border-dark: #404040;
+  
+  /* Shadow Colors */
+  --shadow-light: rgba(26, 26, 26, 0.1);
+  --shadow-medium: rgba(26, 26, 26, 0.2);
+  --shadow-dark: rgba(26, 26, 26, 0.3);
+  
+  /* Hover Effects */
+  --hover-bg: #f0f0f0;
+  --hover-text: #000000;
+  
+  /* Status Colors (keeping minimal for sophistication) */
+  --success-color: #2d2d2d;
+  --error-color: #1a1a1a;
+  --warning-color: #404040;
+  --info-color: #6b6b6b;
+}
+
+/* Apply Theme to Body */
+body.theme-bw {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===============================================
+   HEADER STYLING
+   =============================================== */
+
+/* Header Top */
+.theme-bw .header-top {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.theme-bw .header_list li a {
+  color: var(--text-light);
+  transition: color 0.3s ease;
+}
+
+.theme-bw .header_list li a:hover {
+  color: var(--accent-light-gray);
+}
+
+/* Header Bottom */
+.theme-bw .header-btm {
+  background-color: var(--bg-primary);
+  border-bottom: 2px solid var(--border-light);
+  box-shadow: 0 2px 10px var(--shadow-light);
+}
+
+/* Logo - Default styling for all pages */
+.theme-bw .header-logo img {
+  filter: brightness(0) invert(0);
+  transition: filter 0.3s ease;
+}
+
+.theme-bw .header-logo img:hover {
+  filter: brightness(0) invert(0.2);
+}
+
+/* Logo - Special styling for home page only */
+.theme-bw .home-page .header-logo img {
+  filter: none;
+  background-color: var(--primary-white);
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 2px solid var(--border-light);
+  box-shadow: 0 2px 8px var(--shadow-light);
+  transition: all 0.3s ease;
+}
+
+.theme-bw .home-page .header-logo img:hover {
+  filter: none;
+  background-color: var(--accent-light-gray);
+  border-color: var(--border-medium);
+  box-shadow: 0 4px 12px var(--shadow-medium);
+  transform: translateY(-1px);
+}
+
+/* Navigation */
+.theme-bw .navbar-nav .nav-link {
+  color: var(--text-primary) !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.theme-bw .navbar-nav .nav-link:hover,
+.theme-bw .navbar-nav .nav-link.active {
+  color: var(--primary-black) !important;
+  background-color: var(--hover-bg);
+}
+
+.theme-bw .navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: var(--primary-black);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.theme-bw .navbar-nav .nav-link:hover::after,
+.theme-bw .navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* ===============================================
+   DROPDOWN MENUS (Preserving Original Colors)
+   =============================================== */
+
+.theme-bw .sub-menu {
+  background-color: var(--primary-black) !important;
+  border: 1px solid var(--border-dark);
+  box-shadow: 0 8px 25px var(--shadow-medium);
+  border-radius: 8px;
+}
+
+.theme-bw .sub-menu li a {
+  color: var(--text-light) !important;
+  transition: all 0.3s ease;
+  padding: 12px 20px;
+}
+
+.theme-bw .sub-menu li a:hover {
+  background-color: var(--accent-dark-gray) !important;
+  color: var(--text-light) !important;
+  padding-left: 25px;
+}
+
+.theme-bw .mega-menu {
+  background-color: var(--primary-black) !important;
+  border: 1px solid var(--border-dark);
+}
+
+.theme-bw .mega-menu .menu-title {
+  color: var(--text-light) !important;
+  border-bottom: 1px solid var(--border-dark);
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.theme-bw .mega-menu ul li a {
+  color: var(--text-light) !important;
+  transition: all 0.3s ease;
+}
+
+.theme-bw .mega-menu ul li a:hover {
+  color: var(--accent-light-gray) !important;
+  background-color: transparent;
+}
+
+/* ===============================================
+   BUTTONS
+   =============================================== */
+
+.theme-bw .btn-primary {
+  background-color: var(--primary-black);
+  border-color: var(--primary-black);
+  color: var(--text-light);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.theme-bw .btn-primary:hover {
+  background-color: var(--secondary-black);
+  border-color: var(--secondary-black);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px var(--shadow-medium);
+}
+
+.theme-bw .btn-secondary {
+  background-color: transparent;
+  border: 2px solid var(--primary-black);
+  color: var(--primary-black);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.theme-bw .btn-secondary:hover {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px var(--shadow-medium);
+}
+
+.theme-bw .btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+}
+
+.theme-bw .btn-outline:hover {
+  background-color: var(--primary-black);
+  border-color: var(--primary-black);
+  color: var(--text-light);
+}
+
+/* ===============================================
+   CARDS AND PRODUCT BOXES
+   =============================================== */
+
+.theme-bw .product-box,
+.theme-bw .news-box,
+.theme-bw .card {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.theme-bw .product-box:hover,
+.theme-bw .news-box:hover,
+.theme-bw .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px var(--shadow-medium);
+  border-color: var(--border-medium);
+}
+
+.theme-bw .product-box .product-img,
+.theme-bw .news-box .news-img {
+  overflow: hidden;
+  position: relative;
+}
+
+.theme-bw .product-box .product-img img,
+.theme-bw .news-box .news-img img {
+  transition: transform 0.3s ease;
+}
+
+.theme-bw .product-box:hover .product-img img,
+.theme-bw .news-box:hover .news-img img {
+  transform: scale(1.05);
+}
+
+/* ===============================================
+   FORMS
+   =============================================== */
+
+.theme-bw .form-control {
+  background-color: var(--bg-primary);
+  border: 2px solid var(--border-light);
+  color: var(--text-primary);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.theme-bw .form-control:focus {
+  background-color: var(--bg-primary);
+  border-color: var(--primary-black);
+  color: var(--text-primary);
+  box-shadow: 0 0 0 0.2rem var(--shadow-light);
+}
+
+.theme-bw .form-control::placeholder {
+  color: var(--text-muted);
+}
+
+/* ===============================================
+   FOOTER
+   =============================================== */
+
+.theme-bw footer {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+}
+
+.theme-bw .footer-top {
+  background-color: var(--primary-black);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.theme-bw .footer-box h5 {
+  color: var(--text-light);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.theme-bw .footer-box ul li a {
+  color: var(--accent-light-gray);
+  transition: color 0.3s ease;
+}
+
+.theme-bw .footer-box ul li a:hover {
+  color: var(--text-light);
+}
+
+.theme-bw .footer-btm {
+  background-color: var(--secondary-black);
+  border-top: 1px solid var(--border-dark);
+}
+
+/* ===============================================
+   SLIDER AND BANNERS
+   =============================================== */
+
+.theme-bw .slider-area {
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  position: relative;
+}
+
+.theme-bw .slider-caption h1,
+.theme-bw .slider-caption h2 {
+  color: var(--text-primary);
+  font-weight: 700;
+  text-shadow: 2px 2px 4px var(--shadow-light);
+}
+
+.theme-bw .slider-caption p {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+/* ===============================================
+   SECTIONS
+   =============================================== */
+
+.theme-bw section {
+  background-color: var(--bg-primary);
+}
+
+.theme-bw .section-title h2,
+.theme-bw .section-title h3,
+.theme-bw .section-title h4 {
+  color: var(--text-primary);
+  font-weight: 600;
+  position: relative;
+}
+
+.theme-bw .section-title h2::after,
+.theme-bw .section-title h3::after,
+.theme-bw .section-title h4::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 60px;
+  height: 3px;
+  background-color: var(--primary-black);
+  transform: translateX(-50%);
+}
+
+/* ===============================================
+   UTILITY CLASSES
+   =============================================== */
+
+.theme-bw .text-primary {
+  color: var(--text-primary) !important;
+}
+
+.theme-bw .text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+.theme-bw .text-muted {
+  color: var(--text-muted) !important;
+}
+
+.theme-bw .bg-primary {
+  background-color: var(--bg-primary) !important;
+}
+
+.theme-bw .bg-secondary {
+  background-color: var(--bg-secondary) !important;
+}
+
+.theme-bw .bg-dark {
+  background-color: var(--bg-dark) !important;
+}
+
+.theme-bw .border-light {
+  border-color: var(--border-light) !important;
+}
+
+.theme-bw .border-medium {
+  border-color: var(--border-medium) !important;
+}
+
+/* ===============================================
+   ANIMATIONS AND TRANSITIONS
+   =============================================== */
+
+.theme-bw * {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-bw .fade-in {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.theme-bw .slide-up {
+  animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================================
+   RESPONSIVE ADJUSTMENTS
+   =============================================== */
+
+@media (max-width: 991px) {
+  .theme-bw .navbar-collapse {
+    background-color: var(--primary-black) !important;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+  
+  .theme-bw .navbar-nav .nav-link {
+    color: var(--text-light) !important;
+    border-bottom: 1px solid var(--border-dark);
+  }
+  
+  .theme-bw .navbar-nav .nav-link:hover {
+    background-color: var(--accent-dark-gray) !important;
+    color: var(--text-light) !important;
+  }
+}
+
+/* ===============================================
+   LOADER STYLING
+   =============================================== */
+
+.theme-bw #preloader {
+  background-color: var(--bg-primary);
+}
+
+.theme-bw .loading_wrap {
+  background-color: var(--bg-primary);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 30px var(--shadow-medium);
+}
+
+.theme-bw .loading_wrap img {
+  filter: brightness(0) invert(0);
+}
+
+/* Loader logo - Special styling for home page */
+.theme-bw .home-page .loading_wrap img {
+  filter: none;
+  background-color: var(--primary-white);
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 2px solid var(--border-light);
+  box-shadow: 0 2px 8px var(--shadow-light);
+}
+
+/* ===============================================
+   CART AND SHOPPING ELEMENTS
+   =============================================== */
+
+.theme-bw .cart-box {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  box-shadow: 0 10px 30px var(--shadow-medium);
+  border-radius: 12px;
+}
+
+.theme-bw .cart-icon span {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+}
+
+.theme-bw .price {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.theme-bw .old-price {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+/* ===============================================
+   PAGINATION
+   =============================================== */
+
+.theme-bw .pagination li a {
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-primary);
+  transition: all 0.3s ease;
+}
+
+.theme-bw .pagination li a:hover,
+.theme-bw .pagination li.active a {
+  background-color: var(--primary-black);
+  border-color: var(--primary-black);
+  color: var(--text-light);
+}
+
+/* ===============================================
+   BREADCRUMBS
+   =============================================== */
+
+.theme-bw .breadcrumbs {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.theme-bw .breadcrumbs h1 {
+  color: var(--text-primary);
+}
+
+.theme-bw .breadcrumbs a {
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.theme-bw .breadcrumbs a:hover {
+  color: var(--text-primary);
+}
+
+/* ===============================================
+   TESTIMONIALS
+   =============================================== */
+
+.theme-bw .testimonial {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+}
+
+.theme-bw .testimonial .description {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.theme-bw .testimonial .testimonial-title {
+  color: var(--text-primary);
+}
+
+/* ===============================================
+   NEWSLETTER
+   =============================================== */
+
+.theme-bw .newsletter-section {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+}
+
+.theme-bw .newsletter-section h3 {
+  color: var(--text-light);
+}
+
+.theme-bw .subscribe-input input {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+.theme-bw .subscribe-input input:focus {
+  border-color: var(--text-light);
+  box-shadow: 0 0 0 0.2rem var(--shadow-light);
+}
+
+/* ===============================================
+   SOCIAL ICONS
+   =============================================== */
+
+.theme-bw .social-icons a {
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.theme-bw .social-icons a:hover {
+  color: var(--primary-black);
+  transform: translateY(-2px);
+}
+
+/* ===============================================
+   SEARCH FUNCTIONALITY
+   =============================================== */
+
+.theme-bw .search-form {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+}
+
+.theme-bw .search-form input {
+  background-color: transparent;
+  border: none;
+  color: var(--text-primary);
+}
+
+.theme-bw .search-form input:focus {
+  outline: none;
+}
+
+.theme-bw .search-form button {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.theme-bw .search-form button:hover {
+  background-color: var(--secondary-black);
+}
+
+/* ===============================================
+   MODAL AND POPUP STYLING
+   =============================================== */
+
+.theme-bw .white-popup {
+  background-color: var(--bg-primary);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px var(--shadow-dark);
+}
+
+.theme-bw .white-popup h4 {
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--border-light);
+  padding-bottom: 15px;
+}
+
+.theme-bw .mfp-close {
+  color: var(--text-primary);
+  background-color: var(--bg-secondary);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.theme-bw .mfp-close:hover {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+}
+
+/* ===============================================
+   TABLES
+   =============================================== */
+
+.theme-bw .table {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.theme-bw .table th {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-color: var(--border-light);
+}
+
+.theme-bw .table td {
+  border-color: var(--border-light);
+}
+
+.theme-bw .table-striped tbody tr:nth-of-type(odd) {
+  background-color: var(--bg-secondary);
+}
+
+/* ===============================================
+   ALERTS AND NOTIFICATIONS
+   =============================================== */
+
+.theme-bw .alert {
+  border-radius: 8px;
+  border: none;
+}
+
+.theme-bw .alert-success {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-left: 4px solid var(--primary-black);
+}
+
+.theme-bw .alert-danger {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-left: 4px solid var(--primary-black);
+}
+
+.theme-bw .alert-warning {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-left: 4px solid var(--accent-medium-gray);
+}
+
+.theme-bw .alert-info {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-left: 4px solid var(--accent-medium-gray);
+}
+
+/* ===============================================
+   PROGRESS BARS
+   =============================================== */
+
+.theme-bw .progress {
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.theme-bw .progress-bar {
+  background-color: var(--primary-black);
+  border-radius: 8px;
+}
+
+/* ===============================================
+   BADGES
+   =============================================== */
+
+.theme-bw .badge {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+  border-radius: 6px;
+}
+
+.theme-bw .badge-secondary {
+  background-color: var(--accent-medium-gray);
+  color: var(--text-light);
+}
+
+/* ===============================================
+   TOOLTIPS
+   =============================================== */
+
+.theme-bw .tooltip .tooltip-inner {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+  border-radius: 6px;
+}
+
+.theme-bw .tooltip .arrow::before {
+  border-top-color: var(--primary-black);
+}
+
+/* ===============================================
+   SCROLL TO TOP BUTTON
+   =============================================== */
+
+.theme-bw .scrollup {
+  background-color: var(--primary-black);
+  color: var(--text-light);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.theme-bw .scrollup:hover {
+  background-color: var(--secondary-black);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px var(--shadow-medium);
+}
+
+/* ===============================================
+   FINAL POLISH
+   =============================================== */
+
+/* Ensure all text is readable */
+.theme-bw * {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth scrolling */
+.theme-bw html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+.theme-bw *:focus {
+  outline: 2px solid var(--primary-black);
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  .theme-bw * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+}
