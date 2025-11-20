@@ -1,0 +1,59 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: a2z_db_dev
+    environment:
+      POSTGRES_USER: a2z_user
+      POSTGRES_PASSWORD: a2z_password
+      POSTGRES_DB: a2z_clone_db
+    volumes:
+      - postgres_data_dev:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"  # Different port to avoid conflicts
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U a2z_user -d a2z_clone_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - a2z_network_dev
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: a2z_api_dev
+    environment:
+      DATABASE_URL: postgresql://a2z_user:a2z_password@db:5432/a2z_clone_db
+      SECRET_KEY: dev-secret-key-change-in-production
+      ALGORITHM: HS256
+      ACCESS_TOKEN_EXPIRE_MINUTES: 30
+      DEBUG: True
+      ALLOWED_ORIGINS: http://localhost:3000,http://localhost:8080,http://localhost:5173
+    volumes:
+      - ./uploads:/app/uploads
+      - .:/app  # Mount code for hot reload
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - a2z_network_dev
+    restart: unless-stopped
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload --log-level debug
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+networks:
+  a2z_network_dev:
+    driver: bridge
+
+volumes:
+  postgres_data_dev:
+    driver: local
+

@@ -250,3 +250,6 @@ window.salesChart = new Chart(ctx, {
 **Version**: 2.0  
 **Compatibility**: A2Z Clone Website Template
 
+
+
+

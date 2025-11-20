@@ -153,3 +153,6 @@ Cambiar "Vendor Dashboard" por cualquier texto deseado.
 **Versión**: 1.0  
 **Compatibilidad**: A2Z Clone Website Template
 
+
+
+
